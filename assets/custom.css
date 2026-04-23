@@ -1,0 +1,62 @@
+/* Dark theme overrides for Fixed Income Dashboard */
+body {
+    background-color: #0d1117 !important;
+    color: #e6edf3 !important;
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.card {
+    background-color: #161b22 !important;
+    border: 1px solid #30363d !important;
+}
+
+.nav-link {
+    color: #8b949e !important;
+}
+
+.nav-link.active, .nav-link:hover {
+    color: #58a6ff !important;
+}
+
+/* Dash DataTable overrides */
+.dash-table-container .dash-spreadsheet-container .dash-spreadsheet-inner td,
+.dash-table-container .dash-spreadsheet-container .dash-spreadsheet-inner th {
+    background-color: #161b22 !important;
+    color: #e6edf3 !important;
+    border: 1px solid #30363d !important;
+}
+
+/* Dropdown dark theme */
+.Select-control {
+    background-color: #161b22 !important;
+    border: 1px solid #30363d !important;
+    color: #e6edf3 !important;
+}
+
+.Select-menu-outer {
+    background-color: #161b22 !important;
+    border: 1px solid #30363d !important;
+}
+
+.Select-option {
+    background-color: #161b22 !important;
+    color: #e6edf3 !important;
+}
+
+.Select-option:hover, .Select-option.is-focused {
+    background-color: #21262d !important;
+}
+
+/* Tabs */
+.tab--selected {
+    border-top: 2px solid #58a6ff !important;
+}
+
+/* Slider */
+.rc-slider-track {
+    background-color: #58a6ff !important;
+}
+
+.rc-slider-handle {
+    border-color: #58a6ff !important;
+}
